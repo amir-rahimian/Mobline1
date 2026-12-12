@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:fillViewport="true">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Menu and Dialog Tutorial"
+        app:titleTextColor="?attr/colorOnSurface" />
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="MENUS"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Popup Menu" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnContext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Context Menu - Long Press" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnActionMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contextual Action Mode" />
+
+            <TextView
+                android:id="@+id/txtContextTarget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="?attr/colorSecondaryContainer"
+                android:padding="20dp"
+                android:text="Long press this text"
+                android:textColor="?attr/colorOnSecondaryContainer"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="20dp"
+                android:background="?attr/colorOutlineVariant" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DIALOGS"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBasic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Basic Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Confirmation Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSingle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Single Choice Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMulti"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Multi Choice Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Input Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCustom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Custom Dialog" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date Picker" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Time Picker" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnProgress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Progress Indicator Dialog" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

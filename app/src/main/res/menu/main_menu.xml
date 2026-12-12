@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_search"
+        android:title="Search"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_save"
+        android:title="Save"
+        android:icon="@android:drawable/ic_menu_save"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_more"
+        android:title="More">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_settings"
+                android:title="Settings" />
+
+            <item
+                android:id="@+id/menu_profile"
+                android:title="Profile" />
+
+            <item
+                android:id="@+id/menu_share"
+                android:title="Share" />
+
+            <item
+                android:id="@+id/menu_submenu"
+                android:title="Advanced">
+
+                <menu>
+
+                    <item
+                        android:id="@+id/menu_option1"
+                        android:title="Option 1" />
+
+                    <item
+                        android:id="@+id/menu_option2"
+                        android:title="Option 2" />
+
+                </menu>
+
+            </item>
+
+        </menu>
+
+    </item>
+
+</menu>

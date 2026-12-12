@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/lang_change"
+        android:icon="@drawable/ic_lang"
+        app:showAsAction="always"
+        android:title="Language" />
+
+    <item
+        android:title="Call"
+        app:showAsAction="always"
+        />
+    <item
+        android:title="Message"
+        app:showAsAction="ifRoom"
+        />
+    <item
+        android:id="@+id/sendEmail"
+        android:icon="@drawable/ic_email"
+        app:showAsAction="ifRoom"
+        android:title="Email" />
+
+</menu>
